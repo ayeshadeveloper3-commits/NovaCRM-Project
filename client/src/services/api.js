@@ -1,4 +1,4 @@
-const API_BASE = 'https://novacrm-project.railway.internal';
+const API_BASE = 'https://novacrm-project-production.up.railway.app';
 
 const getAuthHeaders = () => {
   const token = localStorage.getItem('crm_token');
